@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.geehoowb.com/zh/"><b>官网</b></a> ·
-  <a href="https://www.geehoowb.com/zh/download.html"><b>下载</b></a> ·
-  <a href="https://www.geehoowb.com/zh/changelog.html">更新日志</a> ·
-  <a href="https://www.geehoowb.com/en/">English</a>
+  <a href="https://www.geehoowb.com/zh/?from=github"><b>官网</b></a> ·
+  <a href="https://www.geehoowb.com/zh/download.html?from=github"><b>下载</b></a> ·
+  <a href="https://www.geehoowb.com/zh/changelog.html?from=github">更新日志</a> ·
+  <a href="https://www.geehoowb.com/en/?from=github">English</a>
 </p>
 
 ![问 AI：Claude 在内置浏览器里核对单据并修正](assets/hero-ai.png)
@@ -58,7 +58,7 @@
 - **内测期间免费使用**，所有功能都开；一个账号可在 3 台电脑上使用
 - 需要你自己的 Claude Code（官方订阅或任何 Anthropic 兼容接口）
 
-👉 [前往官网下载](https://www.geehoowb.com/zh/download.html)
+👉 [前往官网下载](https://www.geehoowb.com/zh/download.html?from=github)
 
 ## 反馈
 
