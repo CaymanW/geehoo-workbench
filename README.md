@@ -6,13 +6,12 @@
 
 <p align="center">
   服务器、数据库、浏览器、定时任务——你能手动做的，都能交给 Claude Code 去做。<br>
-  macOS / Windows 桌面应用
+  macOS / Windows 桌面应用 · <b>内测期间免费使用</b>
 </p>
 
 <p align="center">
   <a href="https://www.geehoowb.com/zh/"><b>官网</b></a> ·
   <a href="https://www.geehoowb.com/zh/download.html"><b>下载</b></a> ·
-  <a href="https://www.geehoowb.com/zh/pricing.html">价格</a> ·
   <a href="https://www.geehoowb.com/zh/changelog.html">更新日志</a> ·
   <a href="https://www.geehoowb.com/en/">English</a>
 </p>
@@ -53,10 +52,10 @@
 - **每天固定的网页活**：比如每天早上自动填日报
 - **按客户分项目**：十几家客户的服务器、网址、AI 会话各归各的，不串号
 
-## 下载与试用
+## 下载使用
 
 - 支持 **macOS**（Apple 签名并公证）和 **Windows 10 / 11**
-- 注册后 **7 天完整试用**，所有功能都开；一个账号可在 3 台电脑上使用
+- **内测期间免费使用**，所有功能都开；一个账号可在 3 台电脑上使用
 - 需要你自己的 Claude Code（官方订阅或任何 Anthropic 兼容接口）
 
 👉 [前往官网下载](https://www.geehoowb.com/zh/download.html)
